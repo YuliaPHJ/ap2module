@@ -1,0 +1,25 @@
+body {
+  background-color: #0044ff;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+.chair-wall {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.chair {
+  width: 100%;
+  aspect-ratio: 662 / 550;
+
+  background-image: url("../images/chair-sprite.PNG");
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-size: 100% 1200%;
+}
